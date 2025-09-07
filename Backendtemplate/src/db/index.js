@@ -10,7 +10,9 @@ const connectionDB = async() => {
     } catch (error) {
         console.log("MongoDB Connection Error", error)
         process.exit(1)
+    
 
+        
     }
 }
 export default connectionDB;
